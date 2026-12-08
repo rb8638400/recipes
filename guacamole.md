@@ -5,3 +5,4 @@
 * 1 Tsp Salt - ~£0.05
 ## Instructions
 * peel the avocados
+* put one avocado into a bowl
