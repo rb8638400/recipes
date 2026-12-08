@@ -1,4 +1,4 @@
 *.png
 !final.png
 pictures/*
-!pictures/pie*
+!pictures/pie/
